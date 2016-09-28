@@ -23,7 +23,7 @@ chmod +x launch.sh
 
 Then stop it. (Remember NOT to use autolaunch for now.)
 
-Edit the bot and put your bot's API & config:
+Edit the bot and put your bot's token & config it as you like:
 
 ``` 
 nano config.py

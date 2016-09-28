@@ -10,9 +10,18 @@ sudo pip install pyTelegramBotAPI
 Then clone the project:
 
 ```
-git clone https://github.com/WebShark025/MySimpleFirstPythonBot
-cd MySimpleFirstPythonBot
+git clone https://github.com/WebShark025/TheZigZagProject
+cd TheZigZagProject
 ```
+
+Launch the bot once:
+
+``` 
+chmod +x launch.sh
+./launch.sh
+```
+
+Then stop it. (Remember NOT to use autolaunch for now.)
 
 Edit the bot and put your bot's API & config:
 
@@ -22,9 +31,10 @@ nano config.py
 
 And if you want, edit the locale by ```nano locale.py```
 
-Then launch it:
+Then launch it normally:
 
 ``` 
-chmod +x launch.sh
 ./launch.sh
 ```
+
+Enjoy it.
